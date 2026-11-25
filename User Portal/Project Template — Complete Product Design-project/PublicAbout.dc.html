@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="./assets/b3e64677301dbd968a0d7aa4f4859832.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1E40AF}
+</style>
+</helmet>
+<div class="{{themeClass}}" style="position:relative">
+<div style="display:flex;flex-direction:column;min-height:100vh"><header class="pub-nav"><div class="logo" style="padding:0"><span class="logo-mark">T</span>Template</div><nav aria-label="Site"><a class="" href="PublicHome.dc.html">Product</a><a class="" href="PublicFeatures.dc.html">Features</a><a class="" href="PublicPricing.dc.html">Pricing</a><a class="on" href="PublicAbout.dc.html">About</a><a class="" href="PublicBlog.dc.html">Blog</a><a class="" href="PublicContact.dc.html">Contact</a></nav>
+<div class="row"><button class="icon-btn" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"></path></svg></button><a class="btn btn-g" href="AuthSignIn.dc.html">Sign in</a><a class="btn btn-p" href="AuthRegisterEmail.dc.html">Get started</a></div></header><main><section class="wrap hero" style="padding-bottom:40px"><span class="eyebrow">About</span><h1 style="font-size:48px">[Your company story headline]</h1><p class="lead">[Two sentences on why the company exists and who it serves.]</p></section>
+<div class="wrap grid g3" style="padding-bottom:80px"><section class="card card-b col" style="gap:10px"><h3>Mission</h3><p class="muted">[What you are trying to change.]</p></section><section class="card card-b col" style="gap:10px"><h3>Values</h3><p class="muted">[Three to four principles the team works by.]</p></section><section class="card card-b col" style="gap:10px"><h3>Team</h3><p class="muted">[Who is behind the product.]</p></section></div></main><footer class="footer"><div class="wrap between" style="align-items:flex-start;gap:40px">
+<div class="col" style="gap:12px;max-width:320px"><div class="logo" style="padding:0"><span class="logo-mark">T</span>Template</div><p class="muted small">Accounts, security, verification and billing — ready from day one.</p></div>
+<div class="row" style="gap:64px;align-items:flex-start;flex-wrap:wrap">
+<div class="col" style="gap:10px"><span class="eyebrow">Product</span><a href="PublicFeatures.dc.html">Features</a><a href="PublicPricing.dc.html">Pricing</a><a href="PublicBlog.dc.html">Blog</a></div>
+<div class="col" style="gap:10px"><span class="eyebrow">Company</span><a href="PublicAbout.dc.html">About</a><a href="PublicContact.dc.html">Contact</a></div>
+<div class="col" style="gap:10px"><span class="eyebrow">Legal</span><a href="PublicLegal.dc.html">Terms</a><a href="PublicLegal.dc.html">Privacy</a></div></div></div>
+<div class="wrap" style="margin-top:40px"><hr class="divider"><p class="faint small" style="margin-top:20px">© 2026 [Organization name]. All rights reserved.</p></div></footer></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark": {"editor": "boolean", "default": false, "section": "Theme"}, "$preview": {"width": 1440, "height": 900}}'>
+class Component extends DCLogic {
+
+renderVals() {
+const dark = this.props.dark ?? false;
+return { themeClass: dark ? 'tp dark' : 'tp' };
+}
+}
+</script>
+</body>
+</html>

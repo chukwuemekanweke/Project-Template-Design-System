@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>System health (mobile)</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="./assets/b3e64677301dbd968a0d7aa4f4859832.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#1E40AF}
+</style>
+</helmet>
+<div class="{{themeClass}}" style="position:relative;width:390px;overflow:hidden">
+<div class="m-shell"><header class="m-top"><a class="icon-btn" href="AdminMobileMenuMobile.dc.html" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a><div class="logo"><span class="logo-mark">T</span>Template<span class="chip" style="font-size:11px;padding:2px 8px">Admin</span></div><div style="flex:1"></div><button class="icon-btn" type="button" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></header>
+<main class="content"><span class="faint small">Platform</span><div class="page-head"><div><h1>System health</h1><p>Live status of services and integrations.</p></div><div class="row" style="flex-wrap:wrap"><button class="btn btn-s" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Open Grafana</button></div></div>
+<div class="alert a-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.5"/></svg><div>Proposed screen — reads health checks. Deep metrics and traces stay in Grafana.</div></div>
+<div class="grid g4"><section class='card card-b'><div class='between'><b>Web API</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>42 ms p95</p></section><section class='card card-b'><div class='between'><b>Consumer (RabbitMQ)</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>0 messages waiting</p></section><section class='card card-b'><div class='between'><b>Jobs</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>Last run 2 min ago</p></section><section class='card card-b'><div class='between'><b>PostgreSQL</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>12 ms</p></section><section class='card card-b'><div class='between'><b>Redis</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>1 ms</p></section><section class='card card-b'><div class='between'><b>Outbox</b><span class="badge b-warn">Degraded</span></div><p class='muted small' style='margin-top:8px'>38 pending > 5 min</p></section><section class='card card-b'><div class='between'><b>Mailtrap webhooks</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>Last event 1 min ago</p></section><section class='card card-b'><div class='between'><b>KYCAID webhooks</b><span class="badge b-ok">Healthy</span></div><p class='muted small' style='margin-top:8px'>Last event 9 min ago</p></section></div></main></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark": {"editor": "boolean", "default": false, "section": "Theme"}, "$preview": {"width": 390, "height": 800}}'>
+class Component extends DCLogic {
+
+renderVals() {
+const dark = this.props.dark ?? false;
+return { themeClass: dark ? 'tp m dark' : 'tp m' };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2372 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2000,
+      "title": "Foundations",
+      "expand": "fill",
+      "page": "found"
+    },
+    {
+      "file": "PublicHome.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2758,
+      "title": "Home",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicHomeDark.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 2758,
+      "title": "Home · dark",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicHomeMobile.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 390,
+      "h": 3193,
+      "title": "Home · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicHomeMobileDark.dc.html",
+      "x": 3510,
+      "y": 0,
+      "w": 390,
+      "h": 3193,
+      "title": "Home · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "PublicFeatures.dc.html",
+      "x": 0,
+      "y": 3353,
+      "w": 1440,
+      "h": 2474,
+      "title": "Features",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicFeaturesDark.dc.html",
+      "x": 1520,
+      "y": 3353,
+      "w": 1440,
+      "h": 2474,
+      "title": "Features · dark",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicFeaturesMobile.dc.html",
+      "x": 3040,
+      "y": 3353,
+      "w": 390,
+      "h": 3604,
+      "title": "Features · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicFeaturesMobileDark.dc.html",
+      "x": 3510,
+      "y": 3353,
+      "w": 390,
+      "h": 3604,
+      "title": "Features · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "PublicPricing.dc.html",
+      "x": 0,
+      "y": 7117,
+      "w": 1440,
+      "h": 1779,
+      "title": "Pricing",
+      "expand": "fill",
+      "page": "public",
+      "is_interactive": true
+    },
+    {
+      "file": "PublicPricingDark.dc.html",
+      "x": 1520,
+      "y": 7117,
+      "w": 1440,
+      "h": 1779,
+      "title": "Pricing · dark",
+      "expand": "fill",
+      "page": "public",
+      "is_interactive": true
+    },
+    {
+      "file": "PublicPricingMobile.dc.html",
+      "x": 3040,
+      "y": 7117,
+      "w": 390,
+      "h": 2674,
+      "title": "Pricing · mobile",
+      "page": "public",
+      "is_interactive": true
+    },
+    {
+      "file": "PublicPricingMobileDark.dc.html",
+      "x": 3510,
+      "y": 7117,
+      "w": 390,
+      "h": 2674,
+      "title": "Pricing · mobile · dark",
+      "page": "public",
+      "is_interactive": true
+    },
+    {
+      "file": "PublicAbout.dc.html",
+      "x": 0,
+      "y": 9951,
+      "w": 1440,
+      "h": 900,
+      "title": "About",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicAboutDark.dc.html",
+      "x": 1520,
+      "y": 9951,
+      "w": 1440,
+      "h": 900,
+      "title": "About · dark",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicAboutMobile.dc.html",
+      "x": 3040,
+      "y": 9951,
+      "w": 390,
+      "h": 1097,
+      "title": "About · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicAboutMobileDark.dc.html",
+      "x": 3510,
+      "y": 9951,
+      "w": 390,
+      "h": 1097,
+      "title": "About · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "PublicBlog.dc.html",
+      "x": 0,
+      "y": 11208,
+      "w": 1440,
+      "h": 1434,
+      "title": "Blog",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicBlogDark.dc.html",
+      "x": 1520,
+      "y": 11208,
+      "w": 1440,
+      "h": 1434,
+      "title": "Blog · dark",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicBlogMobile.dc.html",
+      "x": 3040,
+      "y": 11208,
+      "w": 390,
+      "h": 2657,
+      "title": "Blog · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicBlogMobileDark.dc.html",
+      "x": 3510,
+      "y": 11208,
+      "w": 390,
+      "h": 2657,
+      "title": "Blog · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "PublicContact.dc.html",
+      "x": 0,
+      "y": 14025,
+      "w": 1440,
+      "h": 1270,
+      "title": "Contact",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicContactDark.dc.html",
+      "x": 1520,
+      "y": 14025,
+      "w": 1440,
+      "h": 1270,
+      "title": "Contact · dark",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicContactMobile.dc.html",
+      "x": 3040,
+      "y": 14025,
+      "w": 390,
+      "h": 1441,
+      "title": "Contact · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicContactMobileDark.dc.html",
+      "x": 3510,
+      "y": 14025,
+      "w": 390,
+      "h": 1441,
+      "title": "Contact · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "PublicLegal.dc.html",
+      "x": 0,
+      "y": 15626,
+      "w": 1440,
+      "h": 1300,
+      "title": "Legal (terms & privacy)",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicLegalDark.dc.html",
+      "x": 1520,
+      "y": 15626,
+      "w": 1440,
+      "h": 1300,
+      "title": "Legal (terms & privacy) · dark",
+      "expand": "fill",
+      "page": "public"
+    },
+    {
+      "file": "PublicLegalMobile.dc.html",
+      "x": 3040,
+      "y": 15626,
+      "w": 390,
+      "h": 1810,
+      "title": "Legal (terms & privacy) · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicLegalMobileDark.dc.html",
+      "x": 3510,
+      "y": 15626,
+      "w": 390,
+      "h": 1810,
+      "title": "Legal (terms & privacy) · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "PublicMobileMenuMobile.dc.html",
+      "x": 3040,
+      "y": 17596,
+      "w": 390,
+      "h": 844,
+      "title": "Mobile menu — marketing · mobile",
+      "page": "public"
+    },
+    {
+      "file": "PublicMobileMenuMobileDark.dc.html",
+      "x": 3510,
+      "y": 17596,
+      "w": 390,
+      "h": 844,
+      "title": "Mobile menu — marketing · mobile · dark",
+      "page": "public"
+    },
+    {
+      "file": "AuthSignIn.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900,
+      "title": "Sign in",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthSignInDark.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 900,
+      "title": "Sign in · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthSignInMobile.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Sign in · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthSignInMobileDark.dc.html",
+      "x": 3510,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Sign in · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterEmail.dc.html",
+      "x": 0,
+      "y": 1060,
+      "w": 1440,
+      "h": 900,
+      "title": "Register — email",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterEmailDark.dc.html",
+      "x": 1520,
+      "y": 1060,
+      "w": 1440,
+      "h": 900,
+      "title": "Register — email · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterEmailMobile.dc.html",
+      "x": 3040,
+      "y": 1060,
+      "w": 390,
+      "h": 844,
+      "title": "Register — email · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterEmailMobileDark.dc.html",
+      "x": 3510,
+      "y": 1060,
+      "w": 390,
+      "h": 844,
+      "title": "Register — email · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterDetails.dc.html",
+      "x": 0,
+      "y": 2120,
+      "w": 1440,
+      "h": 1000,
+      "title": "Register — details",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterDetailsDark.dc.html",
+      "x": 1520,
+      "y": 2120,
+      "w": 1440,
+      "h": 1000,
+      "title": "Register — details · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterDetailsMobile.dc.html",
+      "x": 3040,
+      "y": 2120,
+      "w": 390,
+      "h": 844,
+      "title": "Register — details · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthRegisterDetailsMobileDark.dc.html",
+      "x": 3510,
+      "y": 2120,
+      "w": 390,
+      "h": 844,
+      "title": "Register — details · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthConfirmEmail.dc.html",
+      "x": 0,
+      "y": 3280,
+      "w": 1440,
+      "h": 900,
+      "title": "Confirm email",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthConfirmEmailDark.dc.html",
+      "x": 1520,
+      "y": 3280,
+      "w": 1440,
+      "h": 900,
+      "title": "Confirm email · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthConfirmEmailMobile.dc.html",
+      "x": 3040,
+      "y": 3280,
+      "w": 390,
+      "h": 844,
+      "title": "Confirm email · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthConfirmEmailMobileDark.dc.html",
+      "x": 3510,
+      "y": 3280,
+      "w": 390,
+      "h": 844,
+      "title": "Confirm email · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthTwoFactor.dc.html",
+      "x": 0,
+      "y": 4340,
+      "w": 1440,
+      "h": 900,
+      "title": "Two-factor challenge",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthTwoFactorDark.dc.html",
+      "x": 1520,
+      "y": 4340,
+      "w": 1440,
+      "h": 900,
+      "title": "Two-factor challenge · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthTwoFactorMobile.dc.html",
+      "x": 3040,
+      "y": 4340,
+      "w": 390,
+      "h": 844,
+      "title": "Two-factor challenge · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthTwoFactorMobileDark.dc.html",
+      "x": 3510,
+      "y": 4340,
+      "w": 390,
+      "h": 844,
+      "title": "Two-factor challenge · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotPassword.dc.html",
+      "x": 0,
+      "y": 5400,
+      "w": 1440,
+      "h": 900,
+      "title": "Forgot password — request",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotPasswordDark.dc.html",
+      "x": 1520,
+      "y": 5400,
+      "w": 1440,
+      "h": 900,
+      "title": "Forgot password — request · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotPasswordMobile.dc.html",
+      "x": 3040,
+      "y": 5400,
+      "w": 390,
+      "h": 844,
+      "title": "Forgot password — request · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotPasswordMobileDark.dc.html",
+      "x": 3510,
+      "y": 5400,
+      "w": 390,
+      "h": 844,
+      "title": "Forgot password — request · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotSent.dc.html",
+      "x": 0,
+      "y": 6460,
+      "w": 1440,
+      "h": 900,
+      "title": "Forgot password — link sent",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotSentDark.dc.html",
+      "x": 1520,
+      "y": 6460,
+      "w": 1440,
+      "h": 900,
+      "title": "Forgot password — link sent · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotSentMobile.dc.html",
+      "x": 3040,
+      "y": 6460,
+      "w": 390,
+      "h": 844,
+      "title": "Forgot password — link sent · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthForgotSentMobileDark.dc.html",
+      "x": 3510,
+      "y": 6460,
+      "w": 390,
+      "h": 844,
+      "title": "Forgot password — link sent · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetPassword.dc.html",
+      "x": 0,
+      "y": 7520,
+      "w": 1440,
+      "h": 900,
+      "title": "Reset password — new password",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetPasswordDark.dc.html",
+      "x": 1520,
+      "y": 7520,
+      "w": 1440,
+      "h": 900,
+      "title": "Reset password — new password · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetPasswordMobile.dc.html",
+      "x": 3040,
+      "y": 7520,
+      "w": 390,
+      "h": 844,
+      "title": "Reset password — new password · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetPasswordMobileDark.dc.html",
+      "x": 3510,
+      "y": 7520,
+      "w": 390,
+      "h": 844,
+      "title": "Reset password — new password · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetDone.dc.html",
+      "x": 0,
+      "y": 8580,
+      "w": 1440,
+      "h": 900,
+      "title": "Reset password — done",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetDoneDark.dc.html",
+      "x": 1520,
+      "y": 8580,
+      "w": 1440,
+      "h": 900,
+      "title": "Reset password — done · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetDoneMobile.dc.html",
+      "x": 3040,
+      "y": 8580,
+      "w": 390,
+      "h": 844,
+      "title": "Reset password — done · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetDoneMobileDark.dc.html",
+      "x": 3510,
+      "y": 8580,
+      "w": 390,
+      "h": 844,
+      "title": "Reset password — done · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetExpired.dc.html",
+      "x": 0,
+      "y": 9640,
+      "w": 1440,
+      "h": 900,
+      "title": "Reset password — link expired",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetExpiredDark.dc.html",
+      "x": 1520,
+      "y": 9640,
+      "w": 1440,
+      "h": 900,
+      "title": "Reset password — link expired · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetExpiredMobile.dc.html",
+      "x": 3040,
+      "y": 9640,
+      "w": 390,
+      "h": 844,
+      "title": "Reset password — link expired · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthResetExpiredMobileDark.dc.html",
+      "x": 3510,
+      "y": 9640,
+      "w": 390,
+      "h": 844,
+      "title": "Reset password — link expired · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthPasskeySetup.dc.html",
+      "x": 0,
+      "y": 10700,
+      "w": 1440,
+      "h": 900,
+      "title": "Passkey setup prompt",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthPasskeySetupDark.dc.html",
+      "x": 1520,
+      "y": 10700,
+      "w": 1440,
+      "h": 900,
+      "title": "Passkey setup prompt · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthPasskeySetupMobile.dc.html",
+      "x": 3040,
+      "y": 10700,
+      "w": 390,
+      "h": 844,
+      "title": "Passkey setup prompt · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthPasskeySetupMobileDark.dc.html",
+      "x": 3510,
+      "y": 10700,
+      "w": 390,
+      "h": 844,
+      "title": "Passkey setup prompt · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleLink.dc.html",
+      "x": 0,
+      "y": 11760,
+      "w": 1440,
+      "h": 905,
+      "title": "Link Google account",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleLinkDark.dc.html",
+      "x": 1520,
+      "y": 11760,
+      "w": 1440,
+      "h": 905,
+      "title": "Link Google account · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleLinkMobile.dc.html",
+      "x": 3040,
+      "y": 11760,
+      "w": 390,
+      "h": 844,
+      "title": "Link Google account · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleLinkMobileDark.dc.html",
+      "x": 3510,
+      "y": 11760,
+      "w": 390,
+      "h": 844,
+      "title": "Link Google account · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleRegister.dc.html",
+      "x": 0,
+      "y": 12825,
+      "w": 1440,
+      "h": 900,
+      "title": "Complete Google sign-up",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleRegisterDark.dc.html",
+      "x": 1520,
+      "y": 12825,
+      "w": 1440,
+      "h": 900,
+      "title": "Complete Google sign-up · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleRegisterMobile.dc.html",
+      "x": 3040,
+      "y": 12825,
+      "w": 390,
+      "h": 844,
+      "title": "Complete Google sign-up · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthGoogleRegisterMobileDark.dc.html",
+      "x": 3510,
+      "y": 12825,
+      "w": 390,
+      "h": 844,
+      "title": "Complete Google sign-up · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AuthStates.dc.html",
+      "x": 0,
+      "y": 13885,
+      "w": 1440,
+      "h": 1411,
+      "title": "Sign-in messages & errors",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthStatesDark.dc.html",
+      "x": 1520,
+      "y": 13885,
+      "w": 1440,
+      "h": 1411,
+      "title": "Sign-in messages & errors · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AuthStatesMobile.dc.html",
+      "x": 3040,
+      "y": 13885,
+      "w": 390,
+      "h": 1684,
+      "title": "Sign-in messages & errors · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AuthStatesMobileDark.dc.html",
+      "x": 3510,
+      "y": 13885,
+      "w": 390,
+      "h": 1684,
+      "title": "Sign-in messages & errors · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "AdminSignIn.dc.html",
+      "x": 0,
+      "y": 15729,
+      "w": 1440,
+      "h": 900,
+      "title": "Admin sign in",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AdminSignInDark.dc.html",
+      "x": 1520,
+      "y": 15729,
+      "w": 1440,
+      "h": 900,
+      "title": "Admin sign in · dark",
+      "expand": "fill",
+      "page": "auth"
+    },
+    {
+      "file": "AdminSignInMobile.dc.html",
+      "x": 3040,
+      "y": 15729,
+      "w": 390,
+      "h": 844,
+      "title": "Admin sign in · mobile",
+      "page": "auth"
+    },
+    {
+      "file": "AdminSignInMobileDark.dc.html",
+      "x": 3510,
+      "y": 15729,
+      "w": 390,
+      "h": 844,
+      "title": "Admin sign in · mobile · dark",
+      "page": "auth"
+    },
+    {
+      "file": "UserDashboard.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1500,
+      "title": "Dashboard",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserDashboardDark.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1500,
+      "title": "Dashboard · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserDashboardMobile.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 390,
+      "h": 2295,
+      "title": "Dashboard · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserDashboardMobileDark.dc.html",
+      "x": 3510,
+      "y": 0,
+      "w": 390,
+      "h": 2295,
+      "title": "Dashboard · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserProfile.dc.html",
+      "x": 0,
+      "y": 2455,
+      "w": 1440,
+      "h": 1150,
+      "title": "Profile",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserProfileDark.dc.html",
+      "x": 1520,
+      "y": 2455,
+      "w": 1440,
+      "h": 1150,
+      "title": "Profile · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserProfileMobile.dc.html",
+      "x": 3040,
+      "y": 2455,
+      "w": 390,
+      "h": 1475,
+      "title": "Profile · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserProfileMobileDark.dc.html",
+      "x": 3510,
+      "y": 2455,
+      "w": 390,
+      "h": 1475,
+      "title": "Profile · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserPreferences.dc.html",
+      "x": 0,
+      "y": 4090,
+      "w": 1440,
+      "h": 1248,
+      "title": "Preferences",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserPreferencesDark.dc.html",
+      "x": 1520,
+      "y": 4090,
+      "w": 1440,
+      "h": 1248,
+      "title": "Preferences · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserPreferencesMobile.dc.html",
+      "x": 3040,
+      "y": 4090,
+      "w": 390,
+      "h": 1373,
+      "title": "Preferences · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserPreferencesMobileDark.dc.html",
+      "x": 3510,
+      "y": 4090,
+      "w": 390,
+      "h": 1373,
+      "title": "Preferences · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserSecurity.dc.html",
+      "x": 0,
+      "y": 5623,
+      "w": 1440,
+      "h": 1000,
+      "title": "Security",
+      "expand": "fill",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserSecurityDark.dc.html",
+      "x": 1520,
+      "y": 5623,
+      "w": 1440,
+      "h": 1000,
+      "title": "Security · dark",
+      "expand": "fill",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserSecurityMobile.dc.html",
+      "x": 3040,
+      "y": 5623,
+      "w": 390,
+      "h": 1500,
+      "title": "Security · mobile",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserSecurityMobileDark.dc.html",
+      "x": 3510,
+      "y": 5623,
+      "w": 390,
+      "h": 1500,
+      "title": "Security · mobile · dark",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserTwoFactorSetup.dc.html",
+      "x": 0,
+      "y": 7283,
+      "w": 1440,
+      "h": 1000,
+      "title": "Two-factor setup",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserTwoFactorSetupDark.dc.html",
+      "x": 1520,
+      "y": 7283,
+      "w": 1440,
+      "h": 1000,
+      "title": "Two-factor setup · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserTwoFactorSetupMobile.dc.html",
+      "x": 3040,
+      "y": 7283,
+      "w": 390,
+      "h": 932,
+      "title": "Two-factor setup · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserTwoFactorSetupMobileDark.dc.html",
+      "x": 3510,
+      "y": 7283,
+      "w": 390,
+      "h": 932,
+      "title": "Two-factor setup · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserVerification.dc.html",
+      "x": 0,
+      "y": 8443,
+      "w": 1440,
+      "h": 1000,
+      "title": "Identity verification (KYC)",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserVerificationDark.dc.html",
+      "x": 1520,
+      "y": 8443,
+      "w": 1440,
+      "h": 1000,
+      "title": "Identity verification (KYC) · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserVerificationMobile.dc.html",
+      "x": 3040,
+      "y": 8443,
+      "w": 390,
+      "h": 1500,
+      "title": "Identity verification (KYC) · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserVerificationMobileDark.dc.html",
+      "x": 3510,
+      "y": 8443,
+      "w": 390,
+      "h": 1500,
+      "title": "Identity verification (KYC) · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserBilling.dc.html",
+      "x": 0,
+      "y": 10103,
+      "w": 1440,
+      "h": 1600,
+      "title": "Billing & plans",
+      "expand": "fill",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserBillingDark.dc.html",
+      "x": 1520,
+      "y": 10103,
+      "w": 1440,
+      "h": 1600,
+      "title": "Billing & plans · dark",
+      "expand": "fill",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserBillingMobile.dc.html",
+      "x": 3040,
+      "y": 10103,
+      "w": 390,
+      "h": 2600,
+      "title": "Billing & plans · mobile",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserBillingMobileDark.dc.html",
+      "x": 3510,
+      "y": 10103,
+      "w": 390,
+      "h": 2600,
+      "title": "Billing & plans · mobile · dark",
+      "page": "user",
+      "is_interactive": true
+    },
+    {
+      "file": "UserCheckout.dc.html",
+      "x": 0,
+      "y": 12863,
+      "w": 1440,
+      "h": 1000,
+      "title": "Checkout",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutDark.dc.html",
+      "x": 1520,
+      "y": 12863,
+      "w": 1440,
+      "h": 1000,
+      "title": "Checkout · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutMobile.dc.html",
+      "x": 3040,
+      "y": 12863,
+      "w": 390,
+      "h": 1269,
+      "title": "Checkout · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutMobileDark.dc.html",
+      "x": 3510,
+      "y": 12863,
+      "w": 390,
+      "h": 1269,
+      "title": "Checkout · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutResult.dc.html",
+      "x": 0,
+      "y": 14292,
+      "w": 1440,
+      "h": 900,
+      "title": "Checkout result",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutResultDark.dc.html",
+      "x": 1520,
+      "y": 14292,
+      "w": 1440,
+      "h": 900,
+      "title": "Checkout result · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutResultMobile.dc.html",
+      "x": 3040,
+      "y": 14292,
+      "w": 390,
+      "h": 844,
+      "title": "Checkout result · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserCheckoutResultMobileDark.dc.html",
+      "x": 3510,
+      "y": 14292,
+      "w": 390,
+      "h": 844,
+      "title": "Checkout result · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserBillingHistory.dc.html",
+      "x": 0,
+      "y": 15352,
+      "w": 1440,
+      "h": 950,
+      "title": "Billing history",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserBillingHistoryDark.dc.html",
+      "x": 1520,
+      "y": 15352,
+      "w": 1440,
+      "h": 950,
+      "title": "Billing history · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserBillingHistoryMobile.dc.html",
+      "x": 3040,
+      "y": 15352,
+      "w": 390,
+      "h": 1785,
+      "title": "Billing history · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserBillingHistoryMobileDark.dc.html",
+      "x": 3510,
+      "y": 15352,
+      "w": 390,
+      "h": 1785,
+      "title": "Billing history · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserPurchaseDetail.dc.html",
+      "x": 0,
+      "y": 17297,
+      "w": 1440,
+      "h": 900,
+      "title": "Purchase detail",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserPurchaseDetailDark.dc.html",
+      "x": 1520,
+      "y": 17297,
+      "w": 1440,
+      "h": 900,
+      "title": "Purchase detail · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserPurchaseDetailMobile.dc.html",
+      "x": 3040,
+      "y": 17297,
+      "w": 390,
+      "h": 1258,
+      "title": "Purchase detail · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserPurchaseDetailMobileDark.dc.html",
+      "x": 3510,
+      "y": 17297,
+      "w": 390,
+      "h": 1258,
+      "title": "Purchase detail · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserWallet.dc.html",
+      "x": 0,
+      "y": 18715,
+      "w": 1440,
+      "h": 1000,
+      "title": "Wallet",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletDark.dc.html",
+      "x": 1520,
+      "y": 18715,
+      "w": 1440,
+      "h": 1000,
+      "title": "Wallet · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletMobile.dc.html",
+      "x": 3040,
+      "y": 18715,
+      "w": 390,
+      "h": 1819,
+      "title": "Wallet · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletMobileDark.dc.html",
+      "x": 3510,
+      "y": 18715,
+      "w": 390,
+      "h": 1819,
+      "title": "Wallet · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletTopUp.dc.html",
+      "x": 0,
+      "y": 20694,
+      "w": 1440,
+      "h": 1000,
+      "title": "Wallet top-up",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletTopUpDark.dc.html",
+      "x": 1520,
+      "y": 20694,
+      "w": 1440,
+      "h": 1000,
+      "title": "Wallet top-up · dark",
+      "expand": "fill",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletTopUpMobile.dc.html",
+      "x": 3040,
+      "y": 20694,
+      "w": 390,
+      "h": 1819,
+      "title": "Wallet top-up · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserWalletTopUpMobileDark.dc.html",
+      "x": 3510,
+      "y": 20694,
+      "w": 390,
+      "h": 1819,
+      "title": "Wallet top-up · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "UserMobileMenuMobile.dc.html",
+      "x": 3040,
+      "y": 22673,
+      "w": 390,
+      "h": 844,
+      "title": "Mobile menu — user portal · mobile",
+      "page": "user"
+    },
+    {
+      "file": "UserMobileMenuMobileDark.dc.html",
+      "x": 3510,
+      "y": 22673,
+      "w": 390,
+      "h": 844,
+      "title": "Mobile menu — user portal · mobile · dark",
+      "page": "user"
+    },
+    {
+      "file": "AdminDashboard.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1250,
+      "title": "Admin dashboard",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminDashboardDark.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1250,
+      "title": "Admin dashboard · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminDashboardMobile.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 390,
+      "h": 1901,
+      "title": "Admin dashboard · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminDashboardMobileDark.dc.html",
+      "x": 3510,
+      "y": 0,
+      "w": 390,
+      "h": 1901,
+      "title": "Admin dashboard · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRegistrations.dc.html",
+      "x": 0,
+      "y": 2061,
+      "w": 1440,
+      "h": 1447,
+      "title": "Registration analytics",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRegistrationsDark.dc.html",
+      "x": 1520,
+      "y": 2061,
+      "w": 1440,
+      "h": 1447,
+      "title": "Registration analytics · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRegistrationsMobile.dc.html",
+      "x": 3040,
+      "y": 2061,
+      "w": 390,
+      "h": 2341,
+      "title": "Registration analytics · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRegistrationsMobileDark.dc.html",
+      "x": 3510,
+      "y": 2061,
+      "w": 390,
+      "h": 2341,
+      "title": "Registration analytics · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminActiveUsers.dc.html",
+      "x": 0,
+      "y": 4562,
+      "w": 1440,
+      "h": 1369,
+      "title": "Active-user analytics",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminActiveUsersDark.dc.html",
+      "x": 1520,
+      "y": 4562,
+      "w": 1440,
+      "h": 1369,
+      "title": "Active-user analytics · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminActiveUsersMobile.dc.html",
+      "x": 3040,
+      "y": 4562,
+      "w": 390,
+      "h": 2527,
+      "title": "Active-user analytics · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminActiveUsersMobileDark.dc.html",
+      "x": 3510,
+      "y": 4562,
+      "w": 390,
+      "h": 2527,
+      "title": "Active-user analytics · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentAnalytics.dc.html",
+      "x": 0,
+      "y": 7249,
+      "w": 1440,
+      "h": 1652,
+      "title": "Payment analytics",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentAnalyticsDark.dc.html",
+      "x": 1520,
+      "y": 7249,
+      "w": 1440,
+      "h": 1652,
+      "title": "Payment analytics · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentAnalyticsMobile.dc.html",
+      "x": 3040,
+      "y": 7249,
+      "w": 390,
+      "h": 2767,
+      "title": "Payment analytics · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentAnalyticsMobileDark.dc.html",
+      "x": 3510,
+      "y": 7249,
+      "w": 390,
+      "h": 2767,
+      "title": "Payment analytics · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionAnalytics.dc.html",
+      "x": 0,
+      "y": 10176,
+      "w": 1440,
+      "h": 1402,
+      "title": "Subscription analytics",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionAnalyticsDark.dc.html",
+      "x": 1520,
+      "y": 10176,
+      "w": 1440,
+      "h": 1402,
+      "title": "Subscription analytics · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionAnalyticsMobile.dc.html",
+      "x": 3040,
+      "y": 10176,
+      "w": 390,
+      "h": 2052,
+      "title": "Subscription analytics · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionAnalyticsMobileDark.dc.html",
+      "x": 3510,
+      "y": 10176,
+      "w": 390,
+      "h": 2052,
+      "title": "Subscription analytics · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUsers.dc.html",
+      "x": 0,
+      "y": 12388,
+      "w": 1440,
+      "h": 1035,
+      "title": "Users",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUsersDark.dc.html",
+      "x": 1520,
+      "y": 12388,
+      "w": 1440,
+      "h": 1035,
+      "title": "Users · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUsersMobile.dc.html",
+      "x": 3040,
+      "y": 12388,
+      "w": 390,
+      "h": 2727,
+      "title": "Users · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUsersMobileDark.dc.html",
+      "x": 3510,
+      "y": 12388,
+      "w": 390,
+      "h": 2727,
+      "title": "Users · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUserDetail.dc.html",
+      "x": 0,
+      "y": 15275,
+      "w": 1440,
+      "h": 1400,
+      "title": "User detail",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUserDetailDark.dc.html",
+      "x": 1520,
+      "y": 15275,
+      "w": 1440,
+      "h": 1400,
+      "title": "User detail · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUserDetailMobile.dc.html",
+      "x": 3040,
+      "y": 15275,
+      "w": 390,
+      "h": 2557,
+      "title": "User detail · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminUserDetailMobileDark.dc.html",
+      "x": 3510,
+      "y": 15275,
+      "w": 390,
+      "h": 2557,
+      "title": "User detail · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminStepUp.dc.html",
+      "x": 0,
+      "y": 17992,
+      "w": 1440,
+      "h": 1400,
+      "title": "Step-up MFA confirmation",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminStepUpDark.dc.html",
+      "x": 1520,
+      "y": 17992,
+      "w": 1440,
+      "h": 1400,
+      "title": "Step-up MFA confirmation · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminStepUpMobile.dc.html",
+      "x": 3040,
+      "y": 17992,
+      "w": 390,
+      "h": 2557,
+      "title": "Step-up MFA confirmation · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminStepUpMobileDark.dc.html",
+      "x": 3510,
+      "y": 17992,
+      "w": 390,
+      "h": 2557,
+      "title": "Step-up MFA confirmation · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKyc.dc.html",
+      "x": 0,
+      "y": 20709,
+      "w": 1440,
+      "h": 1050,
+      "title": "KYC monitoring",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycDark.dc.html",
+      "x": 1520,
+      "y": 20709,
+      "w": 1440,
+      "h": 1050,
+      "title": "KYC monitoring · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycMobile.dc.html",
+      "x": 3040,
+      "y": 20709,
+      "w": 390,
+      "h": 2554,
+      "title": "KYC monitoring · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycMobileDark.dc.html",
+      "x": 3510,
+      "y": 20709,
+      "w": 390,
+      "h": 2554,
+      "title": "KYC monitoring · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycDetail.dc.html",
+      "x": 0,
+      "y": 23423,
+      "w": 1440,
+      "h": 1194,
+      "title": "KYC detail",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycDetailDark.dc.html",
+      "x": 1520,
+      "y": 23423,
+      "w": 1440,
+      "h": 1194,
+      "title": "KYC detail · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycDetailMobile.dc.html",
+      "x": 3040,
+      "y": 23423,
+      "w": 390,
+      "h": 2083,
+      "title": "KYC detail · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminKycDetailMobileDark.dc.html",
+      "x": 3510,
+      "y": 23423,
+      "w": 390,
+      "h": 2083,
+      "title": "KYC detail · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPayments.dc.html",
+      "x": 0,
+      "y": 25666,
+      "w": 1440,
+      "h": 1035,
+      "title": "Payments",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentsDark.dc.html",
+      "x": 1520,
+      "y": 25666,
+      "w": 1440,
+      "h": 1035,
+      "title": "Payments · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentsMobile.dc.html",
+      "x": 3040,
+      "y": 25666,
+      "w": 390,
+      "h": 2769,
+      "title": "Payments · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentsMobileDark.dc.html",
+      "x": 3510,
+      "y": 25666,
+      "w": 390,
+      "h": 2769,
+      "title": "Payments · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentDetail.dc.html",
+      "x": 0,
+      "y": 28595,
+      "w": 1440,
+      "h": 1100,
+      "title": "Payment detail",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentDetailDark.dc.html",
+      "x": 1520,
+      "y": 28595,
+      "w": 1440,
+      "h": 1100,
+      "title": "Payment detail · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentDetailMobile.dc.html",
+      "x": 3040,
+      "y": 28595,
+      "w": 390,
+      "h": 2031,
+      "title": "Payment detail · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPaymentDetailMobileDark.dc.html",
+      "x": 3510,
+      "y": 28595,
+      "w": 390,
+      "h": 2031,
+      "title": "Payment detail · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptions.dc.html",
+      "x": 0,
+      "y": 30786,
+      "w": 1440,
+      "h": 1035,
+      "title": "Subscriptions",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionsDark.dc.html",
+      "x": 1520,
+      "y": 30786,
+      "w": 1440,
+      "h": 1035,
+      "title": "Subscriptions · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionsMobile.dc.html",
+      "x": 3040,
+      "y": 30786,
+      "w": 390,
+      "h": 2897,
+      "title": "Subscriptions · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionsMobileDark.dc.html",
+      "x": 3510,
+      "y": 30786,
+      "w": 390,
+      "h": 2897,
+      "title": "Subscriptions · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionDetail.dc.html",
+      "x": 0,
+      "y": 33843,
+      "w": 1440,
+      "h": 1250,
+      "title": "Subscription detail",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionDetailDark.dc.html",
+      "x": 1520,
+      "y": 33843,
+      "w": 1440,
+      "h": 1250,
+      "title": "Subscription detail · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionDetailMobile.dc.html",
+      "x": 3040,
+      "y": 33843,
+      "w": 390,
+      "h": 2365,
+      "title": "Subscription detail · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSubscriptionDetailMobileDark.dc.html",
+      "x": 3510,
+      "y": 33843,
+      "w": 390,
+      "h": 2365,
+      "title": "Subscription detail · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAllocate.dc.html",
+      "x": 0,
+      "y": 36368,
+      "w": 1440,
+      "h": 1397,
+      "title": "Allocate subscription",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAllocateDark.dc.html",
+      "x": 1520,
+      "y": 36368,
+      "w": 1440,
+      "h": 1397,
+      "title": "Allocate subscription · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAllocateMobile.dc.html",
+      "x": 3040,
+      "y": 36368,
+      "w": 390,
+      "h": 1833,
+      "title": "Allocate subscription · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAllocateMobileDark.dc.html",
+      "x": 3510,
+      "y": 36368,
+      "w": 390,
+      "h": 1833,
+      "title": "Allocate subscription · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPlans.dc.html",
+      "x": 0,
+      "y": 38361,
+      "w": 1440,
+      "h": 1035,
+      "title": "Plans + edit drawer",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPlansDark.dc.html",
+      "x": 1520,
+      "y": 38361,
+      "w": 1440,
+      "h": 1035,
+      "title": "Plans + edit drawer · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPlansMobile.dc.html",
+      "x": 3040,
+      "y": 38361,
+      "w": 390,
+      "h": 1452,
+      "title": "Plans + edit drawer · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminPlansMobileDark.dc.html",
+      "x": 3510,
+      "y": 38361,
+      "w": 390,
+      "h": 1452,
+      "title": "Plans + edit drawer · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminProviders.dc.html",
+      "x": 0,
+      "y": 39973,
+      "w": 1440,
+      "h": 1035,
+      "title": "Providers",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminProvidersDark.dc.html",
+      "x": 1520,
+      "y": 39973,
+      "w": 1440,
+      "h": 1035,
+      "title": "Providers · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminProvidersMobile.dc.html",
+      "x": 3040,
+      "y": 39973,
+      "w": 390,
+      "h": 1368,
+      "title": "Providers · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminProvidersMobileDark.dc.html",
+      "x": 3510,
+      "y": 39973,
+      "w": 390,
+      "h": 1368,
+      "title": "Providers · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminReferenceData.dc.html",
+      "x": 0,
+      "y": 41501,
+      "w": 1440,
+      "h": 1035,
+      "title": "Reference data",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminReferenceDataDark.dc.html",
+      "x": 1520,
+      "y": 41501,
+      "w": 1440,
+      "h": 1035,
+      "title": "Reference data · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminReferenceDataMobile.dc.html",
+      "x": 3040,
+      "y": 41501,
+      "w": 390,
+      "h": 1396,
+      "title": "Reference data · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminReferenceDataMobileDark.dc.html",
+      "x": 3510,
+      "y": 41501,
+      "w": 390,
+      "h": 1396,
+      "title": "Reference data · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAudit.dc.html",
+      "x": 0,
+      "y": 43057,
+      "w": 1440,
+      "h": 1035,
+      "title": "Audit history",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAuditDark.dc.html",
+      "x": 1520,
+      "y": 43057,
+      "w": 1440,
+      "h": 1035,
+      "title": "Audit history · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAuditMobile.dc.html",
+      "x": 3040,
+      "y": 43057,
+      "w": 390,
+      "h": 1739,
+      "title": "Audit history · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminAuditMobileDark.dc.html",
+      "x": 3510,
+      "y": 43057,
+      "w": 390,
+      "h": 1739,
+      "title": "Audit history · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSystemHealth.dc.html",
+      "x": 0,
+      "y": 44956,
+      "w": 1440,
+      "h": 1035,
+      "title": "System health",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSystemHealthDark.dc.html",
+      "x": 1520,
+      "y": 44956,
+      "w": 1440,
+      "h": 1035,
+      "title": "System health · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSystemHealthMobile.dc.html",
+      "x": 3040,
+      "y": 44956,
+      "w": 390,
+      "h": 983,
+      "title": "System health · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminSystemHealthMobileDark.dc.html",
+      "x": 3510,
+      "y": 44956,
+      "w": 390,
+      "h": 983,
+      "title": "System health · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminForbidden.dc.html",
+      "x": 0,
+      "y": 46151,
+      "w": 1440,
+      "h": 1035,
+      "title": "403 forbidden",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminForbiddenDark.dc.html",
+      "x": 1520,
+      "y": 46151,
+      "w": 1440,
+      "h": 1035,
+      "title": "403 forbidden · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminForbiddenMobile.dc.html",
+      "x": 3040,
+      "y": 46151,
+      "w": 390,
+      "h": 844,
+      "title": "403 forbidden · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminForbiddenMobileDark.dc.html",
+      "x": 3510,
+      "y": 46151,
+      "w": 390,
+      "h": 844,
+      "title": "403 forbidden · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRoles.dc.html",
+      "x": 0,
+      "y": 47346,
+      "w": 1440,
+      "h": 2114,
+      "title": "Roles & permissions",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRolesDark.dc.html",
+      "x": 1520,
+      "y": 47346,
+      "w": 1440,
+      "h": 2114,
+      "title": "Roles & permissions · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRolesMobile.dc.html",
+      "x": 3040,
+      "y": 47346,
+      "w": 390,
+      "h": 2904,
+      "title": "Roles & permissions · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRolesMobileDark.dc.html",
+      "x": 3510,
+      "y": 47346,
+      "w": 390,
+      "h": 2904,
+      "title": "Roles & permissions · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRoleEdit.dc.html",
+      "x": 0,
+      "y": 50410,
+      "w": 1440,
+      "h": 2847,
+      "title": "Role editor",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRoleEditDark.dc.html",
+      "x": 1520,
+      "y": 50410,
+      "w": 1440,
+      "h": 2847,
+      "title": "Role editor · dark",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRoleEditMobile.dc.html",
+      "x": 3040,
+      "y": 50410,
+      "w": 390,
+      "h": 3797,
+      "title": "Role editor · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminRoleEditMobileDark.dc.html",
+      "x": 3510,
+      "y": 50410,
+      "w": 390,
+      "h": 3797,
+      "title": "Role editor · mobile · dark",
+      "page": "admin"
+    },
+    {
+      "file": "AdminMobileMenuMobile.dc.html",
+      "x": 3040,
+      "y": 54367,
+      "w": 390,
+      "h": 844,
+      "title": "Mobile menu — admin portal · mobile",
+      "page": "admin"
+    },
+    {
+      "file": "AdminMobileMenuMobileDark.dc.html",
+      "x": 3510,
+      "y": 54367,
+      "w": 390,
+      "h": 844,
+      "title": "Mobile menu — admin portal · mobile · dark",
+      "page": "admin"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t_found",
+      "x": 0,
+      "y": -320,
+      "w": 240,
+      "maxW": 3900,
+      "text": "Foundations",
+      "kind": "title1",
+      "page": "found"
+    },
+    {
+      "id": "t_public",
+      "x": 0,
+      "y": -320,
+      "w": 240,
+      "maxW": 3900,
+      "text": "Marketing site — desktop light · desktop dark · mobile light · mobile dark",
+      "kind": "title1",
+      "page": "public"
+    },
+    {
+      "id": "t_auth",
+      "x": 0,
+      "y": -320,
+      "w": 240,
+      "maxW": 3900,
+      "text": "Authentication — desktop light · desktop dark · mobile light · mobile dark",
+      "kind": "title1",
+      "page": "auth"
+    },
+    {
+      "id": "t_user",
+      "x": 0,
+      "y": -320,
+      "w": 240,
+      "maxW": 3900,
+      "text": "User portal — desktop light · desktop dark · mobile light · mobile dark",
+      "kind": "title1",
+      "page": "user"
+    },
+    {
+      "id": "t_admin",
+      "x": 0,
+      "y": -320,
+      "w": 240,
+      "maxW": 3900,
+      "text": "Admin portal — desktop light · desktop dark · mobile light · mobile dark",
+      "kind": "title1",
+      "page": "admin"
+    },
+    {
+      "id": "handoff",
+      "x": 1520,
+      "y": 0,
+      "w": 520,
+      "text": "Handoff for your coding agent\n\n• Each screen row: desktop light, desktop dark, mobile light (390px), mobile dark.\n• Tokens + component classes: design/theme.css in the project. `.m` = phone layout (also kicks in under 700px).\n• Screen → route → API map: design/screen-spec.md.\n• Artboards with a Play button are interactive (tabs, monthly/yearly toggle).\n• State variants (billing, KYC, checkout result) are Tweaks on the artboard.",
+      "size": 24,
+      "fill": "blue",
+      "page": "found"
+    }
+  ],
+  "launch": {
+    "view": "canvas",
+    "page": "found"
+  },
+  "pages": [
+    {
+      "id": "found",
+      "name": "Foundations"
+    },
+    {
+      "id": "public",
+      "name": "Marketing site"
+    },
+    {
+      "id": "auth",
+      "name": "Authentication"
+    },
+    {
+      "id": "user",
+      "name": "User portal"
+    },
+    {
+      "id": "admin",
+      "name": "Admin portal"
+    }
+  ]
+}
